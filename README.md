@@ -42,7 +42,7 @@ Copy-Item .\agents\long-form\planner-agent.agent.md "$workspace\.github\agents\"
 
 Replace `planner-agent.agent.md` with the profile you chose. For a compact alternative, use the matching file from `agents\compact\` instead.
 
-Open the target workspace in VS Code, select the Copilot harness, then choose the agent from the chat agent picker. If it doesn't appear, run **Chat: Open Customizations** and confirm the file is in the workspace's `.github/agents/` folder.
+Open the target workspace in VS Code, open Copilot Chat, and choose the agent from the chat agent picker. If it doesn't appear, run **Chat: Open Customizations** and confirm the file is in the workspace's `.github/agents/` folder.
 
 To update your local copy later:
 
