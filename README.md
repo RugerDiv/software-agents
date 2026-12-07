@@ -2,6 +2,8 @@
 
 Reusable agent profiles for software planning, implementation, review, testing, and delivery. The collection has 29 long-form VS Code agent profiles and 8 compact alternatives.
 
+![Install a VS Code agent profile: get the repository, copy one profile into your workspace, then select it in Copilot Chat](docs/images/install-agent.svg)
+
 ## Choose a profile
 
 ### Long-form profiles
@@ -53,6 +55,8 @@ git pull origin main
 Without Git, open this repository on GitHub, choose **Code > Download ZIP**, and unzip it. These files are agent configuration and prompt text; there is no package to install.
 
 See the [VS Code custom agent guide](https://code.visualstudio.com/docs/agent-customization/custom-agents) and [file reference](https://code.visualstudio.com/docs/agents/reference/custom-agent-file-reference) for current format details.
+
+Run the clone and update commands in Windows PowerShell, the VS Code terminal, or a Termux shell after installing Git with `pkg update` and `pkg install git`. Termux can download and store the profile files, but choosing a custom agent requires opening the target project in desktop VS Code with Copilot Chat.
 
 ## Adapt before use
 
